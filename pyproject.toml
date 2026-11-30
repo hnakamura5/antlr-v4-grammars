@@ -1,0 +1,16 @@
+[project]
+name = "antlr-sandbox"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+antlr-sandbox = "antlr_sandbox:main"
+
+
+[dependency-groups]
+dev = [
+    "antlr4-tools>=0.2.2",
+]

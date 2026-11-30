@@ -1,0 +1,29 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/java
+{
+	"name": "Java",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Use 'postCreateCommand' to run commands after the container is created.
+	"postCreateCommand": "uv sync",
+
+	// Configure tool-specific properties.
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"mike-lischke.vscode-antlr4",
+				"vscjava.vscode-java-pack",
+				"openai.chatgpt",
+				"meta.pyrefly",
+				"broadcommfd.cobol-language-support",
+				"broadcommfd.pli-language-support",
+			]
+		}
+	},
+}

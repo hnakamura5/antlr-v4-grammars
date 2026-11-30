@@ -40,3 +40,8 @@ c/examples/**/*.p
 
 # Ignore Roslyn clone used for C# v7 grammar testing
 csharp/v7/testing/roslyn/
+
+private/
+.antlr/
+target/
+.venv
